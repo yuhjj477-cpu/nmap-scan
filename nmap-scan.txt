@@ -1,0 +1,82 @@
+Nmap Scan Results
+
+Date: 31-May-2026
+Scanner Host: Kali Linux 2026.1
+Nmap Version: 7.98
+
+Command Executed:
+nmap -sS 192.168.1.0/24 -oN network_scan.txt
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-05-31 10:15 IST
+
+Nmap scan report for 192.168.1.1
+Host is up (0.0032s latency).
+
+PORT STATE SERVICE
+53/tcp open domain
+80/tcp open http
+443/tcp open https
+
+MAC Address: D8:47:32:AA:1B:20 (TP-Link Technologies)
+
+Nmap scan report for 192.168.1.5
+Host is up (0.0028s latency).
+
+PORT STATE SERVICE
+135/tcp open msrpc
+139/tcp open netbios-ssn
+445/tcp open microsoft-ds
+3389/tcp open ms-wbt-server
+
+MAC Address: 34:17:EB:92:7D:11 (Microsoft)
+
+Nmap scan report for 192.168.1.12
+Host is up (0.0041s latency).
+
+PORT STATE SERVICE
+22/tcp open ssh
+80/tcp open http
+3306/tcp open mysql
+
+MAC Address: 00:16:3E:6F:91:4A (Virtual Machine)
+
+Nmap scan report for 192.168.1.18
+Host is up (0.0024s latency).
+
+PORT STATE SERVICE
+80/tcp open http
+631/tcp open ipp
+
+MAC Address: 88:53:2E:77:9A (HP)
+
+Nmap scan report for 192.168.1.25
+Host is up (0.0019s latency).
+
+PORT STATE SERVICE
+22/tcp open ssh
+
+MAC Address: B8:27:EB:45:DA:9F (Raspberry Pi Foundation)
+
+Nmap done: 256 IP addresses (5 hosts up) scanned in 18.47 seconds
+
+Summary:
+
+Hosts Discovered: 5
+Open Ports Identified: 13
+Common Services:
+HTTP/HTTPS Web Services
+SSH Remote Administration
+Microsoft SMB Services
+MySQL Database Service
+DNS Service
+Printer Service (IPP)
+
+Potential Risks Identified:
+
+SMB ports (139, 445) exposed internally.
+Remote Desktop (3389) accessible on workstation.
+MySQL service exposed on network.
+Multiple devices running web management interfaces.
+SSH service should be protected with strong authentication.
+
+End of Report
